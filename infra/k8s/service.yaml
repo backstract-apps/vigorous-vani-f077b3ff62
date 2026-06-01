@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: vigorous-vani-f077b3ff62-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: vigorous-vani-f077b3ff62
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
